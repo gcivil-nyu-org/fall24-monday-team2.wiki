@@ -43,6 +43,7 @@
 - As an Admin, I want to be able to view Fitness Trainer Applications.
 - As an Admin, I want to be able to accept or deny Fitness Trainer Applications.
 - As an Admin, I want to provide a reason for rejection. (Tentative)
+- As a User, I want to be able to see a rejection reason for the application. (Tentative)
 
 ### 3.11 Epic 11: Manage Users [Ban, Mute, Warn] - Admin
 - As an Admin, I want to be able to ban a user from the forums.

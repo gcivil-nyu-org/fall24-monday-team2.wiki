@@ -40,7 +40,15 @@
 ### 3.9 Epic 9: Forum Moderation - Admin
 
 ### 3.10 Epic 10: Accept / Reject Fitness Trainer Applications - Admin
+- As an Admin, I want to be able to view Fitness Trainer Applications.
+- As an Admin, I want to be able to accept or deny Fitness Trainer Applications.
+- As an Admin, I want to provide a reason for rejection. (Tentative)
 
 ### 3.11 Epic 11: Manage Users [Ban, Mute, Warn] - Admin
+- As an Admin, I want to be able to ban a user from the forums.
+- As an Admin, I want to be able to mute a user from the forums.
+- As an Admin, I want to be able to warn a user from the forums.
+- As a User, I want to be able to see why action was taken against me.
+
 
 

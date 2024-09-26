@@ -16,10 +16,12 @@
 
 ## 3. Epics
 
-### 3.1 Epic 1: User Registration - User
-- Detailed description of the user registration process, including forms, validations, and account activation.
+### 3.1 Epic 1: User Registration / Login - User, Fitness Trainer, Admin
 - As a user, I want to be able to create an account by signing up with Google.
-- As a user, I want to be able to change my username.
-- As a user, I want to be able to edit and update my account profile.
+- As a user, I want to be able to choose my username.
 - As a user, I want to be able to reset my password via email. (Tentative)
+- As a user, I want to be able to login with my Google Account.
+
+This will go into Manage profile section
+- As a user, I want to be able to edit and update my account profile.
 

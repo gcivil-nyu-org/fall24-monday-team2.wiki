@@ -22,6 +22,25 @@
 - As a user, I want to be able to reset my password via email. (Tentative)
 - As a user, I want to be able to login with my Google Account.
 
-This will go into Manage profile section
+### 3.2 Epic 2: View Metrics & Workouts - User, Fitness Trainer, Admin
+
+### 3.3 Epic 3: Edit Profile & Set Goals - User, Fitness Trainer, Admin
 - As a user, I want to be able to edit and update my account profile.
+
+### 3.4 Epic 4: Enter Data Manually - User, Fitness Trainer, Admin
+
+### 3.5 Epic 5: Forum Interaction & Direct Messaging - User, Fitness Trainer, Admin
+
+### 3.6 Epic 6: Apply to be a Fitness Trainer - User
+
+### 3.7 Epic 7: View User Info [After Request] - Fitness Trainer
+
+### 3.8 Epic 8: Create Workout Plans - Fitness Trainer
+
+### 3.9 Epic 9: Forum Moderation - Admin
+
+### 3.10 Epic 10: Accept / Reject Fitness Trainer Applications - Admin
+
+### 3.11 Epic 11: Manage Users [Ban, Mute, Warn] - Admin
+
 

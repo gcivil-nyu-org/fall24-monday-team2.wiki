@@ -36,8 +36,14 @@
 ### 3.7 Epic 7: View User Info [After Request] - Fitness Trainer
 
 ### 3.8 Epic 8: Create Workout Plans - Fitness Trainer
+- As a fitness trainer, access user health data (heart rate, steps, BMI) to create personalized workout plans when they request one.
+- As a fitness trainer, design and share general workout plans for all users.
+- As a fitness trainer, create dietary programs alongside workout regimens.
 
 ### 3.9 Epic 9: Forum Moderation - Admin
+- As an Admin, review and remove inappropriate or harmful forum posts.
+- As an Admin, issue warnings, mute, or ban users for violating community guidelines.
+- As an Admin, oversee all forum content to ensure compliance with rules.
 
 ### 3.10 Epic 10: Accept / Reject Fitness Trainer Applications - Admin
 - As an Admin, I want to be able to view Fitness Trainer Applications.

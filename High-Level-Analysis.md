@@ -6,13 +6,23 @@
 ## 2. User Personas
 
 ### 2.1 User
-- Description of the User persona, including key characteristics, goals, and challenges.
+- Description of the User persona, including key characteristics, goals, and challenges
+-- Users can measure their workouts and see detailed graphs about their fitness
+-- Set goals for their workouts
+-- Direct message other users
+-- Can react / comment on other people’s milestones and forum posts
 
 ### 2.2 Fitness Trainer
-- Description of the Fitness Trainer persona, outlining their role, responsibilities, and goals within the system.
+- Description of the Fitness Trainer persona, outlining their role, responsibilities, and goals within the system
+-- Special type of users which are approved by admins
+-- Can post general workout plans or dietary programs both for the general public and tailored to a specific user
+-- Everything a regular user can do
 
 ### 2.3 Admin
-- Overview of the Admin persona, including their control over user data and system configurations.
+- Overview of the Admin persona, including their control over user data and system configurations
+-- Administrative actions against other users such as deleting a post, banning a user
+-- Verify users to become personal trainers
+-- Everything a fitness trainer can do
 
 ## 3. Epics
 
@@ -23,30 +33,29 @@
 - As a user, I want to be able to login with my Google Account.
 
 ### 3.2 Epic 2: View Metrics & Workouts - User, Fitness Trainer, Admin
-- As a user, I want to be able to view my BMI, Heart rate, daily steps (that are collected from the data) so I can track my progress
+- As a user, I want to be able to view my BMI, Heart rate, and daily steps so I can track my progress
 - As a user, I want to be able to view my sleep score (calculated from my sleep patterns) so I can improve my sleep  
 - As a user, I want to be able to generate and view personalized workout plans (based on my health data) so I can improve my fitness  
-- As a user, I want to be able to delete old workout plans and/or regenerate new workout plans so I can keep the exercise plans updated  
+- As a user, I want to be able to delete old, and/or regenerate new, workout plans so I can keep the exercise plans updated  
 
 ### 3.3 Epic 3: Edit Profile & Set Goals - User, Fitness Trainer, Admin
-- As a user, I want to be able to view my account profile so I can see my personal details at one place 
-- As a user, I want to be able to edit my account profile so I can keep it up to date 
-- As a user, I want to be able to set personal fitness goals (based on my metrics and workout recommendations), so I can be motivated to workout 
-- As a user, I want to be able to view my personal fitness goals, so I can track my progress 
-- As a user, I want to be able to edit my personal fitness goals, so I can adapt to new workout plans 
+- As a user, I want to be able to view/edit my account profile so I can see my personal details at one place and keep it up to date  
+- As a user, I want to be able to deactivate my account so I can choose to stop sending my health data to the application      
+- As a user, I want to be able to set, view and track personal fitness goals (based on my metrics and workout recommendations), so I can be motivated to workout 
+- As a user, I want to be able to edit or delete, my personal fitness goals, so I can adapt to new workout plans 
 
 ### 3.4 Epic 4: Enter Data Manually - User（Fitness Trainer, Admin）
-- As a user, I want to manually enter my health metrics (such as weight, calories, burned, steps, and heart rate).
+- As a user, I want to be able to manually enter my health metrics (such as weight, calories, burned, steps, and heart rate).
 - As a user, I want to be able to select the date for which the data applies so that I can accurately log past data.
 - As a user, I want to be able to edit or delete manually entered data in case I make a mistake.
-- As a fitness trainer, I want to enter workout results for my clients so that I can keep track of their progress.
+- As a fitness trainer, I want to be able to enter workout results for my clients so that I can keep track of their progress.
 - As an admin, I want to ensure that manual data entries follow reasonable validation rules to maintain data integrity. 
 
 ### 3.5 Epic 5: Forum Interaction & Direct Messaging - User, Fitness Trainer, Admin
-- As a user, I want to post questions or share my experiences in a fitness forum so that I can connect with others and get advice.
-- As a user, I want to interact with other forum users by liking, commenting on, and sharing posts to engage with the community.
-- As a user, I want to send and receive direct messages with other users and fitness trainers so that I can privately discuss my fitness journey or get personalized advice.
-- As an Admin, I want to moderate forum discussions and review direct messages for any inappropriate content to maintain a safe and respectful environment.
+- As a user, I want to be able to post questions or share my experiences in a fitness forum so that I can connect with others and get advice.
+- As a user, I want to be able to interact with other forum users by liking, commenting on, and sharing posts to engage with the community.
+- As a user, I want to be able to send and receive direct messages with other users and fitness trainers so that I can privately discuss my fitness journey or get personalized advice.
+- As an Admin, I want to be able to moderate forum discussions and review direct messages for any inappropriate content to maintain a safe and respectful environment.
 
 ### 3.6 Epic 6: Apply to be a Fitness Trainer - User
 - As a fitness trainer, I want to be able to apply and be verified as a fitness trainer. 

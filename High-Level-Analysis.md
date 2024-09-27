@@ -32,8 +32,10 @@
 ### 3.5 Epic 5: Forum Interaction & Direct Messaging - User, Fitness Trainer, Admin
 
 ### 3.6 Epic 6: Apply to be a Fitness Trainer - User
+- As a fitness trainer, I want to be able to apply and be verified as a fitness trainer. 
 
 ### 3.7 Epic 7: View User Info [After Request] - Fitness Trainer
+- As a fitness trainer, I want to be able to request to view a specific user's information. 
 
 ### 3.8 Epic 8: Create Workout Plans - Fitness Trainer
 - As a fitness trainer, access user health data (heart rate, steps, BMI) to create personalized workout plans when they request one.

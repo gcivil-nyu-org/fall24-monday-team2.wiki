@@ -28,6 +28,7 @@
 - As a user, I want to be able to generate, regenerate and view personalized workout plans (based on my health data) so I can improve my fitness  
 
 ### 3.3 Epic 3: Edit Profile & Set Goals - User, Fitness Trainer, Admin
+- As a user, I want to be able to view my account profile so I can see my personal details at one place 
 - As a user, I want to be able to edit my account profile so I can keep it up to date 
 - As a user, I want to be able to set personal fitness goals (based on my metrics and workout recommendations), so I can be motivated to workout 
 - As a user, I want to be able to view my personal fitness goals, so I can track my progress 

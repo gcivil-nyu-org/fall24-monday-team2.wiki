@@ -23,9 +23,15 @@
 - As a user, I want to be able to login with my Google Account.
 
 ### 3.2 Epic 2: View Metrics & Workouts - User, Fitness Trainer, Admin
+- As a user, I want to be able to view my BMI, Heart rate, daily steps (that are collected from the data) so I can track my progress
+- As a user, I want to be able to view my sleep score (calculated from my sleep patterns) so I can improve my sleep  
+- As a user, I want to be able to generate, regenerate and view personalized workout plans (based on my health data) so I can improve my fitness  
 
 ### 3.3 Epic 3: Edit Profile & Set Goals - User, Fitness Trainer, Admin
-- As a user, I want to be able to edit and update my account profile.
+- As a user, I want to be able to edit my account profile so I can keep it up to date 
+- As a user, I want to be able to set personal fitness goals (based on my metrics and workout recommendations), so I can be motivated to workout 
+- As a user, I want to be able to view my personal fitness goals, so I can track my progress 
+- As a user, I want to be able to edit my personal fitness goals, so I can adapt to new workout plans 
 
 ### 3.4 Epic 4: Enter Data Manually - User（Fitness Trainer, Admin）
 - As a user, I want to manually enter my health metrics (such as weight, calories, burned, steps, and heart rate).
@@ -48,14 +54,14 @@
 - As a fitness trainer, I want to be able to view a specific user's health metrics, information, and workout goals. 
 
 ### 3.8 Epic 8: Create Workout Plans - Fitness Trainer
-- As a fitness trainer, access user health data (heart rate, steps, BMI) to create personalized workout plans when they request one.
-- As a fitness trainer, design and share general workout plans for all users.
-- As a fitness trainer, create dietary programs alongside workout regimens.
+- As a fitness trainer, I want to be able to access user health data (heart rate, steps, BMI) to create personalized workout plans when they request one.
+- As a fitness trainer, I want to be able to design and share general workout plans for all users.
+- As a fitness trainer, I want to be able to create dietary programs alongside workout regimens.
 
 ### 3.9 Epic 9: Forum Moderation - Admin
-- As an Admin, review and remove inappropriate or harmful forum posts.
-- As an Admin, issue warnings, mute, or ban users for violating community guidelines.
-- As an Admin, oversee all forum content to ensure compliance with rules.
+- As an Admin, I want to be able to review and remove inappropriate or harmful forum posts.
+- As an Admin, I want to be able to issue warnings, mute, or ban users for violating community guidelines.
+- As an Admin, I want to be able to oversee all forum content to ensure compliance with rules.
 
 ### 3.10 Epic 10: Accept / Reject Fitness Trainer Applications - Admin
 - As an Admin, I want to be able to view Fitness Trainer Applications.

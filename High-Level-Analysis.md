@@ -27,9 +27,18 @@
 ### 3.3 Epic 3: Edit Profile & Set Goals - User, Fitness Trainer, Admin
 - As a user, I want to be able to edit and update my account profile.
 
-### 3.4 Epic 4: Enter Data Manually - User, Fitness Trainer, Admin
+### 3.4 Epic 4: Enter Data Manually - User（Fitness Trainer, Admin）
+- As a user, I want to manually enter my health metrics (such as weight, calories, burned, steps, and heart rate).
+- As a user, I want to be able to select the date for which the data applies so that I can accurately log past data.
+- As a user, I want to be able to edit or delete manually entered data in case I make a mistake.
+- As a fitness trainer, I want to enter workout results for my clients so that I can keep track of their progress.
+- As an admin, I want to ensure that manual data entries follow reasonable validation rules to maintain data integrity. 
 
 ### 3.5 Epic 5: Forum Interaction & Direct Messaging - User, Fitness Trainer, Admin
+- As a user, I want to post questions or share my experiences in a fitness forum so that I can connect with others and get advice.
+- As a user, I want to interact with other forum users by liking, commenting on, and sharing posts to engage with the community.
+- As a user, I want to send and receive direct messages with other users and fitness trainers so that I can privately discuss my fitness journey or get personalized advice.
+- As an Admin, I want to moderate forum discussions and review direct messages for any inappropriate content to maintain a safe and respectful environment.
 
 ### 3.6 Epic 6: Apply to be a Fitness Trainer - User
 - As a fitness trainer, I want to be able to apply and be verified as a fitness trainer. 

@@ -69,14 +69,13 @@ Overview of the Admin persona, including their control over user data and system
 - As a fitness trainer, I want to be able to view a specific user's health metrics, information, and workout goals.
 
 ### 3.9 Epic 9: Create Workout Plans - Fitness Trainer
-- As a fitness trainer, I want to be able to access user health data (heart rate, steps, BMI) to create personalized workout plans when they request one.
-- As a fitness trainer, I want to be able to design and share general workout plans for all users.
-- As a fitness trainer, I want to be able to create dietary programs alongside workout regimens.
+- As a fitness trainer, I want to be able to access user health data (heart rate, steps, BMI) so that I can create personalized workout plans when they request one.
+- As a fitness trainer, I want to be able to design workout plans so that I can share workout plans to all users.
+- As a fitness trainer, I want to be able to create dietary programs so that I can share workout plans to all users (tentative).
 
 ### 3.10 Epic 10: Forum Moderation - Admin
-- As an Admin, I want to be able to review and remove inappropriate or harmful forum posts.
-- As an Admin, I want to be able to issue warnings, mute, or ban users for violating community guidelines.
-- As an Admin, I want to be able to oversee all forum content to ensure compliance with rules.
+- As an Admin, I want to be able to review inappropriate or harmful forum posts so that I can remove them.
+- As an Admin, I want to be able to oversee all forum content so that I can ensure compliance with rules.
 
 ### 3.11 Epic 11: Accept / Reject Fitness Trainer Applications - Admin
 - As an Admin, I want to be able to accept or deny Fitness Trainer Applications.

@@ -1,4 +1,4 @@
-Welcome to the fall24-monday-team2 wiki!
+Welcome to the fall24-monday-team2 (FitOn) wiki!
 
 # Content
 

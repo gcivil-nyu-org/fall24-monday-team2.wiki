@@ -25,7 +25,8 @@
 ### 3.2 Epic 2: View Metrics & Workouts - User, Fitness Trainer, Admin
 - As a user, I want to be able to view my BMI, Heart rate, daily steps (that are collected from the data) so I can track my progress
 - As a user, I want to be able to view my sleep score (calculated from my sleep patterns) so I can improve my sleep  
-- As a user, I want to be able to generate, regenerate and view personalized workout plans (based on my health data) so I can improve my fitness  
+- As a user, I want to be able to generate and view personalized workout plans (based on my health data) so I can improve my fitness  
+- As a user, I want to be able to delete old workout plans and/or regenerate new workout plans so I can keep the exercise plans updated  
 
 ### 3.3 Epic 3: Edit Profile & Set Goals - User, Fitness Trainer, Admin
 - As a user, I want to be able to view my account profile so I can see my personal details at one place 

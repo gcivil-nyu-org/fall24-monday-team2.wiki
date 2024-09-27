@@ -7,10 +7,10 @@
 
 ### 2.1 User
 - Description of the User persona, including key characteristics, goals, and challenges
-* *  Users can measure their workouts and see detailed graphs about their fitness
--- Set goals for their workouts
--- Direct message other users
--- Can react / comment on other people’s milestones and forum posts
+**  Users can measure their workouts and see detailed graphs about their fitness
+** Set goals for their workouts
+** Direct message other users
+** Can react / comment on other people’s milestones and forum posts
 
 ### 2.2 Fitness Trainer
 - Description of the Fitness Trainer persona, outlining their role, responsibilities, and goals within the system

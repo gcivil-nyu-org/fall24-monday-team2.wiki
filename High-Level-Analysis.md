@@ -48,16 +48,16 @@ Overview of the Admin persona, including their control over user data and system
 - As a user / FT / Admin, I want to be able to edit or delete, my personal fitness goals, so I can adapt to new workout plans.
 
 ### 3.5 Epic 5: Enter Data Manually - User, Fitness Trainer, Admin
-- As a user / FT / Admin, I want to be able to manually enter my health metrics (such as weight, calories, burned, steps, and heart rate).
-- As a user / FT / Admin, I want to be able to select the date for which the data applies so that I can accurately log past data.
-- As a user / FT / Admin, I want to be able to edit or delete manually entered data in case I make a mistake.
+- As a user / FT / Admin, I want to be able to manually enter my health metrics (such as weight, calories, burned, steps, and heart rate) so I can keep track of my progress.
+- As a user / FT / Admin, I want to be able to select the date for which the data applies so I can accurately log past data.
+- As a user / FT / Admin, I want to be able to edit or delete manually entered data so I can make adjustment when I make a mistake.
 - As a fitness trainer, I want to be able to enter workout results for my clients so that I can keep track of their progress (Tentative).
-- As an admin, I want to ensure that manual data entries follow reasonable validation rules to maintain data integrity. 
+- As an admin, I want to be able to examine the data entered so I can ensure that manual data entries follow reasonable validation rules to maintain data integrity. 
 
 ### 3.6 Epic 6: Forum Interaction & Direct Messaging - User, Fitness Trainer, Admin
-- As a user / FT / Admin, I want to be able to post questions or share my experiences in a fitness forum so that I can connect with others and get advice.
-- As a user / FT / Admin, I want to be able to interact with other forum users by liking, commenting on, and sharing posts to engage with the community
-- As a user / FT / Admin, I want to be able to send and receive direct messages with other users and fitness trainers so that I can privately discuss my fitness journey or get personalized advice.
+- As a user / FT / Admin, I want to be able to post questions or share my experiences in a fitness forum so I can connect with others and get advice.
+- As a user / FT / Admin, I want to be able to interact with other forum users by liking, commenting on, and sharing posts so I can engage with the community
+- As a user / FT / Admin, I want to be able to send and receive direct messages with other users and fitness trainers so I can privately discuss my fitness journey or get personalized advice.
 
 
 ### 3.7 Epic 7: Apply to be a Fitness Trainer - User

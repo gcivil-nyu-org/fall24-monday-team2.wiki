@@ -58,7 +58,7 @@ Overview of the Admin persona, including their control over user data and system
 - As a user / FT / Admin, I want to be able to post questions or share my experiences in a fitness forum so that I can connect with others and get advice.
 - As a user / FT / Admin, I want to be able to interact with other forum users by liking, commenting on, and sharing posts to engage with the community
 - As a user / FT / Admin, I want to be able to send and receive direct messages with other users and fitness trainers so that I can privately discuss my fitness journey or get personalized advice.
-- As an Admin, I want to be able to moderate forum discussions and review direct messages for any inappropriate content to maintain a safe and respectful environment. (Reviewing DM might be a breach in privacy.)
+
 
 ### 3.7 Epic 7: Apply to be a Fitness Trainer - User
 - As a user, I want to be able to apply to be a fitness trainer on the application.

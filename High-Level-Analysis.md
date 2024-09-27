@@ -51,7 +51,7 @@ Overview of the Admin persona, including their control over user data and system
 - As a user / FT / Admin, I want to be able to manually enter my health metrics (such as weight, calories, burned, steps, and heart rate).
 - As a user / FT / Admin, I want to be able to select the date for which the data applies so that I can accurately log past data.
 - As a user / FT / Admin, I want to be able to edit or delete manually entered data in case I make a mistake.
-- As a fitness trainer, I want to be able to enter workout results for my clients so that I can keep track of their progress.
+- As a fitness trainer, I want to be able to enter workout results for my clients so that I can keep track of their progress (Tentative).
 - As an admin, I want to ensure that manual data entries follow reasonable validation rules to maintain data integrity. 
 
 ### 3.6 Epic 6: Forum Interaction & Direct Messaging - User, Fitness Trainer, Admin

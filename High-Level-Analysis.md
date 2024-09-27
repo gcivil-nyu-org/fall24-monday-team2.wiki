@@ -36,6 +36,7 @@
 
 ### 3.7 Epic 7: View User Info [After Request] - Fitness Trainer
 - As a fitness trainer, I want to be able to request to view a specific user's information. 
+- As a fitness trainer, I want to be able to view a specific user's health metrics, information, and workout goals. 
 
 ### 3.8 Epic 8: Create Workout Plans - Fitness Trainer
 - As a fitness trainer, access user health data (heart rate, steps, BMI) to create personalized workout plans when they request one.

@@ -27,7 +27,7 @@ Overview of the Admin persona, including their control over user data and system
 ## 3. Epics
 
 ### 3.1 Epic 1: User Registration / Login - User, Fitness Trainer, Admin
-- As a user, I want to be able to create an account by signing up with Google
+- As a user, I want to be able to create an account by signing up with Google Authentication 
 - As a user, I want to be able to choose my username
 - As a user, I want to be able to reset my password via email (Tentative)
 - As a user, I want to be able to login with my Google Account

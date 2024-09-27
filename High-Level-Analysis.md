@@ -61,7 +61,8 @@ Overview of the Admin persona, including their control over user data and system
 - As an Admin, I want to be able to moderate forum discussions and review direct messages for any inappropriate content to maintain a safe and respectful environment. (Reviewing DM might be a breach in privacy.)
 
 ### 3.7 Epic 7: Apply to be a Fitness Trainer - User
-- As a user, I want to be able to apply to be a fitness trainer on the application
+- As a user, I want to be able to apply to be a fitness trainer on the application.
+- As an Admin, I want to be able to view the list of Fitness Trainer Applications.
 
 ### 3.8 Epic 8: View User Info [After Request] - Fitness Trainer
 - As a fitness trainer, I want to be able to request to view a specific user's information.
@@ -78,7 +79,6 @@ Overview of the Admin persona, including their control over user data and system
 - As an Admin, I want to be able to oversee all forum content to ensure compliance with rules.
 
 ### 3.11 Epic 11: Accept / Reject Fitness Trainer Applications - Admin
-- As an Admin, I want to be able to view Fitness Trainer Applications.
 - As an Admin, I want to be able to accept or deny Fitness Trainer Applications.
 - As an Admin, I want to provide a reason for rejection (Tentative).
 - As a User, I want to be able to see a rejection reason for the application (Tentative).

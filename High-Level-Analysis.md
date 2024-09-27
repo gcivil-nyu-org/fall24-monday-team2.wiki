@@ -1,36 +1,36 @@
 # High-Level Analysis
 
 ## 1. Diagram
-- Add your diagram here, possibly by embedding an image or linking to an external diagram.
+- Add your diagram here, possibly by embedding an image or linking to an external diagram
 
 ## 2. User Personas
 
 ### 2.1 User
-- Description of the User persona, including key characteristics, goals, and challenges
-* *  Users can measure their workouts and see detailed graphs about their fitness
-* * Set goals for their workouts
-* * Direct message other users
-* * Can react / comment on other people’s milestones and forum posts
+Description of the User persona, including key characteristics, goals, and challenges
+*  Users can measure their workouts and see detailed graphs about their fitness
+* Set goals for their workouts
+* Direct message other users
+* Can react / comment on other people’s milestones and forum posts
 
 ### 2.2 Fitness Trainer
-- Description of the Fitness Trainer persona, outlining their role, responsibilities, and goals within the system
--- Special type of users which are approved by admins
--- Can post general workout plans or dietary programs both for the general public and tailored to a specific user
--- Everything a regular user can do
+Description of the Fitness Trainer persona, outlining their role, responsibilities, and goals within the system
+* Special type of users which are approved by admins
+* Can post general workout plans or dietary programs both for the general public and tailored to a specific user
+* Everything a regular user can do
 
 ### 2.3 Admin
-- Overview of the Admin persona, including their control over user data and system configurations
--- Administrative actions against other users such as deleting a post, banning a user
--- Verify users to become personal trainers
--- Everything a fitness trainer can do
+Overview of the Admin persona, including their control over user data and system configurations
+* Administrative actions against other users such as deleting a post, banning a user
+* Verify users to become personal trainers
+* Everything a fitness trainer can do
 
 ## 3. Epics
 
 ### 3.1 Epic 1: User Registration / Login - User, Fitness Trainer, Admin
-- As a user, I want to be able to create an account by signing up with Google.
-- As a user, I want to be able to choose my username.
-- As a user, I want to be able to reset my password via email. (Tentative)
-- As a user, I want to be able to login with my Google Account.
+- As a user, I want to be able to create an account by signing up with Google
+- As a user, I want to be able to choose my username
+- As a user, I want to be able to reset my password via email (Tentative)
+- As a user, I want to be able to login with my Google Account
 
 ### 3.2 Epic 2: View Metrics & Workouts - User, Fitness Trainer, Admin
 - As a user, I want to be able to view my BMI, Heart rate, and daily steps so I can track my progress
@@ -53,38 +53,38 @@
 
 ### 3.5 Epic 5: Forum Interaction & Direct Messaging - User, Fitness Trainer, Admin
 - As a user, I want to be able to post questions or share my experiences in a fitness forum so that I can connect with others and get advice.
-- As a user, I want to be able to interact with other forum users by liking, commenting on, and sharing posts to engage with the community.
-- As a user, I want to be able to send and receive direct messages with other users and fitness trainers so that I can privately discuss my fitness journey or get personalized advice.
-- As an Admin, I want to be able to moderate forum discussions and review direct messages for any inappropriate content to maintain a safe and respectful environment.
+- As a user, I want to be able to interact with other forum users by liking, commenting on, and sharing posts to engage with the community
+- As a user, I want to be able to send and receive direct messages with other users and fitness trainers so that I can privately discuss my fitness journey or get personalized advice
+- As an Admin, I want to be able to moderate forum discussions and review direct messages for any inappropriate content to maintain a safe and respectful environment
 
 ### 3.6 Epic 6: Apply to be a Fitness Trainer - User
-- As a fitness trainer, I want to be able to apply and be verified as a fitness trainer. 
+- As a fitness trainer, I want to be able to apply and be verified as a fitness trainer  
 
 ### 3.7 Epic 7: View User Info [After Request] - Fitness Trainer
-- As a fitness trainer, I want to be able to request to view a specific user's information. 
-- As a fitness trainer, I want to be able to view a specific user's health metrics, information, and workout goals. 
+- As a fitness trainer, I want to be able to request to view a specific user's information  
+- As a fitness trainer, I want to be able to view a specific user's health metrics, information, and workout goals 
 
 ### 3.8 Epic 8: Create Workout Plans - Fitness Trainer
-- As a fitness trainer, I want to be able to access user health data (heart rate, steps, BMI) to create personalized workout plans when they request one.
-- As a fitness trainer, I want to be able to design and share general workout plans for all users.
-- As a fitness trainer, I want to be able to create dietary programs alongside workout regimens.
+- As a fitness trainer, I want to be able to access user health data (heart rate, steps, BMI) to create personalized workout plans when they request one
+- As a fitness trainer, I want to be able to design and share general workout plans for all users
+- As a fitness trainer, I want to be able to create dietary programs alongside workout regimens
 
 ### 3.9 Epic 9: Forum Moderation - Admin
-- As an Admin, I want to be able to review and remove inappropriate or harmful forum posts.
-- As an Admin, I want to be able to issue warnings, mute, or ban users for violating community guidelines.
-- As an Admin, I want to be able to oversee all forum content to ensure compliance with rules.
+- As an Admin, I want to be able to review and remove inappropriate or harmful forum posts
+- As an Admin, I want to be able to issue warnings, mute, or ban users for violating community guidelines
+- As an Admin, I want to be able to oversee all forum content to ensure compliance with rules
 
 ### 3.10 Epic 10: Accept / Reject Fitness Trainer Applications - Admin
-- As an Admin, I want to be able to view Fitness Trainer Applications.
-- As an Admin, I want to be able to accept or deny Fitness Trainer Applications.
-- As an Admin, I want to provide a reason for rejection. (Tentative)
-- As a User, I want to be able to see a rejection reason for the application. (Tentative)
+- As an Admin, I want to be able to view Fitness Trainer Applications
+- As an Admin, I want to be able to accept or deny Fitness Trainer Applications
+- As an Admin, I want to provide a reason for rejection (Tentative)
+- As a User, I want to be able to see a rejection reason for the application (Tentative)
 
 ### 3.11 Epic 11: Manage Users [Ban, Mute, Warn] - Admin
-- As an Admin, I want to be able to ban a user from the forums.
-- As an Admin, I want to be able to mute a user from the forums.
-- As an Admin, I want to be able to warn a user from the forums.
-- As a User, I want to be able to see why action was taken against me.
+- As an Admin, I want to be able to ban a user from the forums
+- As an Admin, I want to be able to mute a user from the forums
+- As an Admin, I want to be able to warn a user from the forums
+- As a User, I want to be able to see why action was taken against me
 
 
 

@@ -1,7 +1,7 @@
 # High-Level Analysis
 
 ## 1. Diagram
-`<blockquote class="imgur-embed-pub" lang="en" data-id="a/3JoiDiQ"  ><a href="//imgur.com/a/3JoiDiQ">UML Diagram</a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>`
+[UML Diagram](https://imgur.com/a/3JoiDiQ)
 
 ## 2. User Personas
 

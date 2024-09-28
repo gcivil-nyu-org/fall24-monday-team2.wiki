@@ -27,13 +27,13 @@ Overview of the Admin persona, including their control over user data and system
 ## 3. Epics
 
 ### 3.1 Epic 1: User Registration - User,
-- As a user, I want to be able to create an account by signing up with Google Authentication.
-- As a user, I want to be able to choose my username.
+- As a user, I want to be able to create an account by signing up with Google Authentication so that I can come back to the app recurrently.
+- As a user, I want to be able to choose my username so that I can have some customization of my account.
 
 ### 3.2 Epic 2: Login - User, Fitness Trainer, Admin
-- As a user / FT / Admin, I want to be able to reset my password via email (Tentative).
-- As a user / FT / Admin, I want to be able to login with my Google Account.
-- As a user / FT / Admin, I want to be able to get a login error if I am trying to login with an incorrect password.
+- As a user / FT / Admin, I want to be able to reset my password via email so that I can re-login to my account.(Tentative).
+- As a user / FT / Admin, I want to be able to login with my Google Account so that I can access all other features on the app.
+- As a user / FT / Admin, I want to be able to get a login error if I am trying to login with an incorrect password so that I am aware that I am inputting the wrong credentials.
 
 ### 3.3 Epic 3: View Metrics & Workouts - User, Fitness Trainer, Admin
 - As a user / FT / Admin, I want to be able to view my BMI, Heart rate, and daily steps so I can track my progress.
@@ -42,51 +42,54 @@ Overview of the Admin persona, including their control over user data and system
 - As a user / FT / Admin, I want to be able to delete old, and/or regenerate new, workout plans so I can keep the exercise plans updated.
 
 ### 3.4 Epic 4: Edit Profile & Set Goals - User, Fitness Trainer, Admin
-- As a user / FT / Admin, I want to be able to view/edit my account profile so I can see my personal details at one place and keep it up to date.
-- As a user / FT, I want to be able to deactivate my account so I can choose to stop sending my health data to the application.
-- As a user / FT / Admin, I want to be able to set, view and track personal fitness goals (based on my metrics and workout recommendations), so I can be motivated to workout.
-- As a user / FT / Admin, I want to be able to edit or delete, my personal fitness goals, so I can adapt to new workout plans.
+- As a user / FT / Admin, I want to be able to view/edit my account profile so that I can see my personal details at one place and keep it up to date.
+- As a user / FT, I want to be able to deactivate my account so that I can choose to stop sending my health data to the application.
+- As a user / FT / Admin, I want to be able to set, view and track personal fitness goals (based on my metrics and workout recommendations), so that I can be motivated to workout.
+- As a user / FT / Admin, I want to be able to edit or delete, my personal fitness goals, so that I can adapt to new workout plans.
 
 ### 3.5 Epic 5: Enter Data Manually - User, Fitness Trainer, Admin
-- As a user / FT / Admin, I want to be able to manually enter my health metrics (such as weight, calories, burned, steps, and heart rate) so I can keep track of my progress.
-- As a user / FT / Admin, I want to be able to select the date for which the data applies so I can accurately log past data.
-- As a user / FT / Admin, I want to be able to edit or delete manually entered data so I can make adjustment when I make a mistake.
+- As a user / FT / Admin, I want to be able to manually enter my health metrics (such as weight, calories, burned, steps, and heart rate) so that I can keep track of my progress.
+- As a user / FT / Admin, I want to be able to select the date for which the data applies so that I can accurately log past data.
+- As a user / FT / Admin, I want to be able to edit or delete manually entered data so that I can make adjustment when I make a mistake.
 - As a fitness trainer, I want to be able to enter workout results for my clients so that I can keep track of their progress (Tentative).
-- As an admin, I want to be able to examine the data entered so I can ensure that manual data entries follow reasonable validation rules to maintain data integrity. 
+- As an admin, I want to be able to examine the data entered so that I can ensure that manual data entries follow reasonable validation rules to maintain data integrity. 
 
 ### 3.6 Epic 6: Forum Interaction & Direct Messaging - User, Fitness Trainer, Admin
-- As a user / FT / Admin, I want to be able to post questions or share my experiences in a fitness forum so I can connect with others and get advice.
-- As a user / FT / Admin, I want to be able to interact with other forum users by liking, commenting on, and sharing posts so I can engage with the community
-- As a user / FT / Admin, I want to be able to send and receive direct messages with other users and fitness trainers so I can privately discuss my fitness journey or get personalized advice.
+- As a user / FT / Admin, I want to be able to post questions or share my experiences in a fitness forum so that I can connect with others and get advice.
+- As a user / FT / Admin, I want to be able to interact with other forum users by liking, commenting on, and sharing posts so that I can engage with the community.
+
+### 3.7 Epic 7 Direct Messaging - User, Fitness Trainer, Admin
+- As a user / FT / Admin, I want to be able to send and receive direct messages with other users and fitness trainers so that I can privately discuss my fitness journey or get personalized advice.
+- As a user / FT / Admin, I want to be able to create group chats with any other user so that I can create groups with similar interests or have group chats with people I am familiar with.
 
 
-### 3.7 Epic 7: Apply to be a Fitness Trainer - User
-- As a user, I want to be able to apply to be a fitness trainer on the application.
-- As an Admin, I want to be able to view the list of Fitness Trainer Applications.
+### 3.8 Epic 8: Apply to be a Fitness Trainer - User
+- As a user, I want to be able to apply to be a fitness trainer on the application so that I can access features only available to fitness trainers.
+- As an Admin, I want to be able to view the list of Fitness Trainer Applications so that I can accept or reject each one individually.
 
-### 3.8 Epic 8: View User Info [After Request] - Fitness Trainer
-- As a fitness trainer, I want to be able to request to view a specific user's information.
-- As a fitness trainer, I want to be able to view a specific user's health metrics, information, and workout goals.
+### 3.9 Epic 9: View User Info [After Request] - Fitness Trainer
+- As a fitness trainer, I want to be able to request to view a specific user's information so that I can see their data and aid in creating a custom workout plan.
+- As a fitness trainer, I want to be able to view a specific user's health metrics, information, and workout goals so that I can create personalized workout plans.
 
-### 3.9 Epic 9: Create Workout Plans - Fitness Trainer
+### 3.10 Epic 10: Create Workout Plans - Fitness Trainer
 - As a fitness trainer, I want to be able to access user health data (heart rate, steps, BMI) so that I can create personalized workout plans when they request one.
 - As a fitness trainer, I want to be able to design workout plans so that I can share workout plans to all users.
 - As a fitness trainer, I want to be able to create dietary programs so that I can share workout plans to all users (tentative).
 
-### 3.10 Epic 10: Forum Moderation - Admin
+### 3.11 Epic 11: Forum Moderation - Admin
 - As an Admin, I want to be able to review inappropriate or harmful forum posts so that I can remove them.
 - As an Admin, I want to be able to oversee all forum content so that I can ensure compliance with rules.
 
-### 3.11 Epic 11: Accept / Reject Fitness Trainer Applications - Admin
-- As an Admin, I want to be able to accept or deny Fitness Trainer Applications.
-- As an Admin, I want to provide a reason for rejection (Tentative).
-- As a User, I want to be able to see a rejection reason for the application (Tentative).
+### 3.12 Epic 12: Accept / Reject Fitness Trainer Applications - Admin
+- As an Admin, I want to be able to accept or deny Fitness Trainer Applications so that I can ensure accepted Fitness Trainers are of high quality.
+- As an Admin, I want to provide a reason for rejection so that the user is aware of the reason their application was rejected (Tentative).
+- As a User, I want to be able to see a rejection reason for the application so that I am informed why my application was rejected (Tentative).
 
-### 3.12 Epic 12: Manage Users [Ban, Mute, Warn] - Admin
-- As an Admin, I want to be able to ban a user from the forums.
-- As an Admin, I want to be able to mute a user from the forums.
-- As an Admin, I want to be able to warn a user from the forums.
-- As a User, I want to be able to see why action was taken against me.
+### 3.13 Epic 13: Manage Users [Ban, Mute, Warn] - Admin
+- As an Admin, I want to be able to ban a user from the forums so that they can no longer come back on their account.
+- As an Admin, I want to be able to mute a user from the forums so that they are prevented from commenting on the forums.
+- As an Admin, I want to be able to warn a user from the forums so that they are aware they broke compliance rules.
+- As a User, I want to be able to see why action was taken against me so that I am informed of the reason action was taken against me.
 
 
 

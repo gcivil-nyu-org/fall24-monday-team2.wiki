@@ -81,14 +81,14 @@ An Admin has full control over the app's user data and system configurations. Th
 - As an Admin, I want to be able to oversee all forum content so that I can ensure compliance with rules.
 
 ### 3.11 Epic 11: Accept / Reject Fitness Trainer Applications - Admin
-- As an Admin, I want to be able to accept or deny Fitness Trainer Applications so that I can ensure accepted Fitness Trainers are of high quality.
+- As an Admin, I want to be able to accept or deny Fitness Trainer Applications so that I can ensure accepted Fitness Trainers are of high quality
 - As an Admin, I want to provide a reason for rejection so that the user is aware of the reason their application was rejected (Tentative).
-- As a User, I want to be able to see a rejection reason for the application so that I am informed why my application was rejected (Tentative).
+- As a User, I want to be able to see a rejection reason for the application so that I am informed why my application was rejected (Tentative)
 
 ### 3.12 Epic 12: Manage Users [Ban, Mute, Warn] - Admin
 - As an Admin, I want to be able to ban a user from the forums so that they can no longer come back on their account.
 - As an Admin, I want to be able to mute a user from the forums so that they are prevented from commenting on the forums.
-- As an Admin, I want to be able to warn a user from the forums so that they are aware they broke compliance rules.
+- As an Admin, I want to be able to warn a user for violating the rules of forums so that they are aware they broke compliance rules.
 - As a User, I want to be able to see why action was taken against me so that I am informed of the reason action was taken against me.
 
 

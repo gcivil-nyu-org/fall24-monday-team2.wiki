@@ -8,24 +8,24 @@
 ### 2.1 User
 A User is an individual who utilizes the app to track their fitness progress, set personal goals, and engage with the fitness community. They can monitor their metrics, such as BMI and heart rate, manually enter data, follow workout plans, and participate in forum discussions. Users also have the option to send direct messages to others and interact with posts, offering a personalized fitness journey.
 
-*  Users can measure their workouts and see detailed graphs about their fitness
-* Set goals for their workouts
-* Direct message other users
-* Can react / comment on other people’s milestones and forum posts
+*  Users can measure their workouts and see detailed graphs about their fitness.
+* Set goals for their workouts.
+* Direct message other users.
+* Can react / comment on other people’s milestones and forum posts.
 
 ### 2.2 Fitness Trainer
 A Fitness Trainer is a special type of user approved by admins, with the ability to create and share general or personalized workout plans and dietary programs. In addition to everything a regular user can do, fitness trainers can request access to specific user data for tailored coaching and provide professional advice to clients. They play a key role in helping users achieve their fitness goals.
 
-* Special type of users which are approved by admins
-* Can post general workout plans or dietary programs both for the general public and tailored to a specific user
-* Everything a regular user can do
+* Special type of users which are approved by admins.
+* Can post general workout plans or dietary programs both for the general public and tailored to a specific user.
+* Everything a regular user can do.
 
 ### 2.3 Admin
 An Admin has full control over the app's user data and system configurations. They manage the verification of fitness trainers, oversee forum content, and take administrative actions such as banning, muting, or warning users. Admins ensure that the community adheres to the app's rules while maintaining the quality of personal trainers and the safety of the forums.
 
-* Administrative actions against other users such as deleting a post, banning a user
-* Verify users to become personal trainers
-* Everything a fitness trainer can do
+* Administrative actions against other users such as deleting a post, banning a user.
+* Verify users to become personal trainers.
+* Everything a fitness trainer can do.
 
 ## 3. Epics
 

@@ -69,7 +69,7 @@ An Admin has full control over the app's user data and system configurations. Th
 
 ### 3.8 Epic 8: View User Info [After Request] - Fitness Trainer
 - As a fitness trainer, I want to be able to request to view a specific user's information so that I can see their data and aid in creating a custom workout plan.
-- As a fitness trainer, I want to be able to view a specific user's health metrics, information, and workout goals so that I can create personalized workout plans.
+- As a user, I want to be able to provide access to my health data to a fitness trainer so that I can receive a personalized regimen tailored to my goals. 
 
 ### 3.9 Epic 9: Create Workout Plans - Fitness Trainer
 - As a fitness trainer, I want to be able to access user health data (heart rate, steps, BMI) so that I can create personalized workout plans when they request one.

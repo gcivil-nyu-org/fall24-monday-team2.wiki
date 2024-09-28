@@ -1,7 +1,7 @@
 # High-Level Analysis
 
 ## 1. Diagram
-- Add your diagram here, possibly by embedding an image or linking to an external diagram
+`<blockquote class="imgur-embed-pub" lang="en" data-id="a/3JoiDiQ"  ><a href="//imgur.com/a/3JoiDiQ">UML Diagram</a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>`
 
 ## 2. User Personas
 

@@ -55,7 +55,7 @@ An Admin has full control over the app's user data and system configurations. Th
 - As a fitness trainer, I want to be able to enter workout results for my clients so that I can keep track of their progress (Tentative).
 - As an admin, I want to be able to examine the data entered so that I can ensure that manual data entries follow reasonable validation rules to maintain data integrity. 
 
-### 3.5 Epic 5: Forum Interaction & Direct Messaging - User, Fitness Trainer, Admin
+### 3.5 Epic 5: Forum Interaction - User, Fitness Trainer, Admin
 - As a user / FT / Admin, I want to be able to post questions or share my experiences in a fitness forum so that I can connect with others and get advice.
 - As a user / FT / Admin, I want to be able to interact with other forum users by liking, commenting on, and sharing posts so that I can engage with the community.
 

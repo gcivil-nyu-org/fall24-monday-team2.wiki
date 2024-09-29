@@ -31,12 +31,11 @@ An Admin has full control over the app's user data and system configurations. Th
 
 ### 3.1 Epic 1: Login & User Registration - User, Fitness Trainer, Admin
 - As a user, I want to be able to create an account by signing up with username and password so that I can come back to the app recurrently.
-- As a user, I want to be able to create an account by signing up with Google Authentication so that I can come back to the app recurrently.
-- As a user, I want to be able to choose my username after Google Sign up so that I can have some customization of my account.
+- As a user, I want to be able to link my device with Google Authentication so that I can get real time data from FitBit device.
 - As a user / FT / Admin, I want to be able to reset my password via email so that I can re-login to my account. (Tentative).
-- As a user / FT / Admin, I want to be able to login with my username and password so that I can access all other features on the app.
-- As a user / FT / Admin, I want to be able to login with my Google Account so that I can access all other features on the app.
-- As a user / FT / Admin, I want to be able to get a login error if I am trying to login with an incorrect password so that I am aware that I am inputting the wrong credentials.
+- As a user / FT / Admin, I want to be able to login with my username and password so that I can access all features on the app.
+- As a user / FT / Admin, I want to be able to link my device with Google Authentication so that I can get real time data from FitBit device.
+- As a user / FT / Admin, I want to be able to get a login error if I am trying to login with an incorrect username/password so that I am aware that I am inputting the wrong credentials.
 
 ### 3.2 Epic 2: View Metrics & Workouts - User, Fitness Trainer, Admin
 - As a user / FT / Admin, I want to be able to view my BMI, Heart rate, and daily steps so I can track my progress.

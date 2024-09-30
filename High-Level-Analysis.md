@@ -1,7 +1,7 @@
 # High-Level Analysis
 
 ## 1. Diagram
-![UML Diagram](https://i.imgur.com/5SgR5W0.png)
+![UML Diagram](https://imgur.com/dsajxDA)
 
 ## 2. User Personas
 

@@ -83,6 +83,7 @@ An Admin has full control over the app's user data and system configurations. Th
 - As an Admin, I want to be able to oversee all forum content so that I can ensure compliance with rules.
 
 ### 3.12 Epic 12: Accept / Reject Fitness Trainer Applications - Admin
+- As an Admin, I want to be able to view a list of Fitness Trainer Applications so that I can arbitrate them for credibility 
 - As an Admin, I want to be able to accept or deny Fitness Trainer Applications so that I can ensure accepted Fitness Trainers are of high quality
 - As an Admin, I want to provide a reason for rejection so that the user is aware of the reason their application was rejected (Tentative).
 - As a User, I want to be able to see a rejection reason for the application so that I am informed why my application was rejected (Tentative)

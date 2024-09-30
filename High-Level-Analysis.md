@@ -1,7 +1,7 @@
 # High-Level Analysis
 
 ## 1. Diagram
-![High Level Context Diagram](https://imgur.com/C3Rf1Ke)
+![High Level Context Diagram](https://imgur.com/C3Rf1Ke.png)
 
 ## 2. User Personas
 

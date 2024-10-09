@@ -25,14 +25,18 @@
    Configure your AWS credentials by running:
    ```bash
    aws configure
+```
 
 ### 4. **Pull from the Develop Branch**
 git checkout develop
 git pull origin develop
+```
 
-## 5. **Activate Virtual Environment**
+### 5. **Activate Virtual Environment**
 venv\Scripts\activate
 source venv/bin/activate
+```
 
-## 6. **Run the DynamoDB Test**
+### 6. **Run the DynamoDB Test**
 python test_dynamodb.py
+```

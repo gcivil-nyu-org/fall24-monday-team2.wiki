@@ -19,6 +19,7 @@
    Once AWS CLI is installed, verify the installation by running the following in your terminal or command prompt:
    ```bash
    aws --version
+```
 
 
 ### 3. **Configure AWS CLI**
@@ -28,15 +29,18 @@
 ```
 
 ### 4. **Pull from the Develop Branch**
+```
 git checkout develop
 git pull origin develop
 ```
 
 ### 5. **Activate Virtual Environment**
+```
 venv\Scripts\activate
 source venv/bin/activate
 ```
 
 ### 6. **Run the DynamoDB Test**
+```
 python test_dynamodb.py
 ```

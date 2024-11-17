@@ -27,12 +27,11 @@ Welcome to the testing party! Please follow the instructions below to help us te
    - You can either create your own thread or reply to an existing one.
    - Feel free to comment on a thread or reply to a specific post.
 
-7. **Download Google Fit and Link Your Google Account**
+7. **Download Google Fit and Link Your Google Account (If gmail was provided for testing) **
    - Download Google Fit on your phone.
-   - Link your Google account to sync fitness data with your Apple Watch or other smartwatch. (If you used Gmail during registration; otherwise, skip this step)
-
-8. **Sign In with Google**
-   - Navigate to the metrics section and click "Sign in with Google." (Skip if you did not use a Gmail address)
+   - Link your Google account to sync fitness data with your Apple Watch or other smartwatch.
+8. **Sign In with Google (If gmail was provided for testing)**
+   - Navigate to the metrics section and click "Sign in with Google."
 
 9. **Add Manual Data**
    - Feel free to add any manual data to your metrics.

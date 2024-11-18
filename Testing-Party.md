@@ -27,7 +27,7 @@ Welcome to the testing party! Please follow the instructions below to help us te
    - You can either create your own thread or reply to an existing one.
    - Feel free to comment on a thread or reply to a specific post.
 
-7. **Download Google Fit and Link Your Google Account (If gmail was provided for testing) **
+7. **Download Google Fit and Link Your Google Account (If gmail was provided for testing)**
    - Download Google Fit on your phone.
    - Link your Google account to sync fitness data with your Apple Watch or other smartwatch.
 8. **Sign In with Google (If gmail was provided for testing)**
@@ -37,7 +37,7 @@ Welcome to the testing party! Please follow the instructions below to help us te
    - Feel free to add any manual data to your metrics.
 
 10. **Admin Account Login**
-    - Log in with the `team<your number>_admin` account (e.g., `team1_admin`).
+    - Log in with the `team<your number>_admin` account (e.g., `team1_admin`, ta_admin, prof_admin).
     - The password is the same as the username.
     - This account has regular user permissions plus administrative features.
 

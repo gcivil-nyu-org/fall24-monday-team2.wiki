@@ -59,4 +59,9 @@ Link: http://fiton-dev-without-template.us-west-2.elasticbeanstalk.com/
 
 ---
 
+## What Not to Test:
+1. ** Multiple Reset Password Requests**
+   - After submitting your email and seeing "Password Reset Email Sent: Please check your email for a link to reset your password," do not go back to the previous page (inputting email) and make another password request. 
+   - Please only make one password request. 
+
 Enjoy testing and have fun!

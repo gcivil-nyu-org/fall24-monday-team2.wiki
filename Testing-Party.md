@@ -4,6 +4,8 @@ Welcome to the testing party! Please follow the instructions below to help us te
 
 ---
 
+Link: http://fiton-dev-without-template.us-west-2.elasticbeanstalk.com/
+
 ## Steps to Follow:
 
 1. **Create a New Account**

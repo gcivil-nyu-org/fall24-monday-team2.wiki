@@ -67,11 +67,12 @@ Link: http://fiton-dev-without-template.us-west-2.elasticbeanstalk.com/
    - After submitting your email and seeing "Password Reset Email Sent: Please check your email for a link to reset your password," do not go back to the previous page (inputting email) and make another password request
    - Please only make one password request
 
-2. Forum Filter By Type 
+2. Forum Filter By Type:
    - Do not filter the threads by Thread or Reply
+   - Do not expect any of the filters to retain the "state" after clicking on the "Apply Filter" button, it will be reset instantaneously
 
-3. Adding Metrics Blood Pressure & Glucose 
-   - In the Metrics page (after authenticating with Google), do not add values for types Blood Pressure and Blood Glucose
+3. Manual Entry of Certain Health Metrics: 
+   - In the Metrics page, (after authenticating with Google), do not manually add values for the following data types: Sleep Data, Exercises, Blood Pressure & Glucose
 
 4. A regular user Accepting or Denying or Providing Access to Fitness Trainers  
    - In the "Fitness Trainers" page for a regular user, the buttons to "Accept", "Deny", and "Provide Access" buttons are not to be tested

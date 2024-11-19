@@ -67,4 +67,7 @@ Link: http://fiton-dev-without-template.us-west-2.elasticbeanstalk.com/
 2. Forum Filter By Type 
    - Do not filter the threads by Thread or Reply. 
 
+3. Adding Metrics Blood Pressure & Glucose 
+   - In the Metrics page (after authenticating with Google), do not add values for types Blood Pressure and Blood Glucose. 
+
 Enjoy testing and have fun!

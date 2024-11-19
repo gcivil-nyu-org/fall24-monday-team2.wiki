@@ -6,42 +6,62 @@ Welcome to the testing party! Please follow the instructions below to help us te
 
 Link: http://fiton-dev-without-template.us-west-2.elasticbeanstalk.com/
 
+## Admin Accounts:
+
+
+    ------------------------------------------------------------------------------------------------------------------------------------
+    |     User:     |     Professor      |      TA        |     Team 1       |       Team 3      |       Team 4      |      Team 5     | 
+    ------------------------------------------------------------------------------------------------------------------------------------
+    |   Username:   |     prof_admin     |    ta_admin    |   team1_admin    |     team3_admin   |     team4_admin   |    team5_admin  |
+    ------------------------------------------------------------------------------------------------------------------------------------
+    |   Password:   |     prof_admin     |    ta_admin    |   team1_admin    |     team3_admin   |     team4_admin   |    team5_admin  | 
+    ------------------------------------------------------------------------------------------------------------------------------------
+
+
 ## Steps to Follow:
 
 1. **Create a New Account**
-   - Complete the registration form and set a password.
-   - Use a real email address to test the reset password functionality.
+   - Complete the registration form and set a password 
+   - Use a real email address to test the reset password functionality 
 
 2. **Login**
    - Use the credentials you just created to log in.
 
 3. **Edit Your Profile**
-   - You can add a phone number, address, or even apply to be a fitness trainer.
+   - You can add a profile picture, phone number, address, bio, or even update your name, gender, date of birth
 
-4. **Apply to Be a Fitness Trainer**
-   - Complete the application form.
-   - Only PDFs are accepted for the file attachment.
+4. **Apply to Become a Fitness Trainer** (Only available for regular User Persona)
+   - Complete the application form
+   - Only PDFs are accepted for the file attachment
 
 5. **Navigate to the Forums**
-   - Try using the filters to sort through threads.
+   - Try using the filters to search and filter through threads  
 
-6. **Create or Reply to a Post**
-   - You can either create your own thread or reply to an existing one.
-   - Feel free to comment on a thread or reply to a specific post.
+6. **Create a Thread, Post, or a Reply**
+   - You can either create your own Thread, or Post to an existing one, and Reply to others' existing Posts in the Thread
+   - You can delete your own Posts and Replies in any Thread, but not the Thread itself
+   - You can Like or Report any Thread or Post
 
 7. **Download Google Fit and Link Your Google Account (If gmail was provided for testing)**
-   - Download Google Fit on your phone.
-   - Link your Google account to sync fitness data with your Apple Watch or other smartwatch.
+   - Download Google Fit app on your phone
+   - Link your Google account to sync fitness data with your Apple Watch or other smartwatch
+   - If you do not have smartwatch, you can link it with the "Health App" on any iPhone
+   
 8. **Sign In with Google (If gmail was provided for testing)**
-   - Navigate to the metrics section and click "Sign in with Google."
+   - Navigate to the Metrics (redirected to Profile) section and click "Sign in with Google"
+   - Navigate back to the Metrics Page for viewing the realtime Health data
 
 9. **Add Manual Data**
-   - Feel free to add any manual data to your metrics.
+   - Feel free to add any 'allowed' manual data to your Metrics (Please make note of the what Metrics not to test in this feature below) 
+
+   ***  
+   *****Note:***** The regular user authentication on our app 'FitOn', with a real or a fake email ID, is different from the Google Authentication of only a valid email account
+   ***  
 
 10. **Admin Account Login**
-    - Log in with the `team<your number>_admin` account (e.g., `team1_admin`, ta_admin, prof_admin).
-    - The password is the same as the username.
-    - This account has regular user permissions plus administrative features.
+    - Log in with the `team<your number>_admin` account (e.g., `team1_admin`, ta_admin, prof_admin)
+    - The password is the same as the username
+    - This account has regular user permissions plus administrative features
 
 11. **Ban or Mute Your Created Account**
     - Ensure the account you created has posted a thread or reply before banning or muting it.

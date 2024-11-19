@@ -1,10 +1,13 @@
 # Testing Party Instructions
 
-Welcome to the testing party! Please follow the instructions below to help us test various features of the application.
+Welcome to the testing party! Please follow the instructions below to help us test various features of the application 
+
+**Please Reach out to Us whenever You are stuck and/or would like assistance in understanding some features** 
 
 ---
 
 Link: http://fiton-dev-without-template.us-west-2.elasticbeanstalk.com/
+
 
 ## Admin Accounts:
 
@@ -18,6 +21,8 @@ Link: http://fiton-dev-without-template.us-west-2.elasticbeanstalk.com/
     ------------------------------------------------------------------------------------------------------------------------------------
 
 
+
+
 ## Steps to Follow:
 
 1. **Create a New Account**
@@ -25,22 +30,26 @@ Link: http://fiton-dev-without-template.us-west-2.elasticbeanstalk.com/
    - Use a real email address to test the reset password functionality 
 
 2. **Login**
-   - Use the credentials you just created to log in.
+   - Use the credentials you just created to log in
 
-3. **Edit Your Profile**
-   - You can add a profile picture, phone number, address, bio, or even update your name, gender, date of birth
-
-4. **Apply to Become a Fitness Trainer** (Only available for regular User Persona)
-   - Complete the application form
-   - Only PDFs are accepted for the file attachment
-
-5. **Navigate to the Forums**
+3. **Navigate to the Forums**
    - Try using the filters to search and filter through threads  
 
-6. **Create a Thread, Post, or a Reply**
+4. **Create a Thread, Post, or a Reply**
    - You can either create your own Thread, or Post to an existing one, and Reply to others' existing Posts in the Thread
    - You can delete your own Posts and Replies in any Thread, but not the Thread itself
    - You can Like or Report any Thread or Post
+
+5. **Edit Your Profile**
+   - You can add/update a profile picture, phone number, address, bio, or delete them
+   - You can even update your name, gender, date of birth
+   - You cannot edit or update the "Email" fields alone
+
+6. **Apply to Become a Fitness Trainer**
+    > (Only available for Regular User Persona)  
+   - Complete the application form with at least the required data and submit
+   - Only PDF files are accepted for the file attachment in Resume/Certifications
+   - Further functionality 
 
 7. **Download Google Fit and Link Your Google Account (If gmail was provided for testing)**
    - Download Google Fit app on your phone
@@ -52,7 +61,9 @@ Link: http://fiton-dev-without-template.us-west-2.elasticbeanstalk.com/
    - Navigate back to the Metrics Page for viewing the realtime Health data
 
 9. **Add Manual Data**
-   - Feel free to add any 'allowed' manual data to your Metrics (Please make note of the what Metrics not to test in this feature below) 
+   - Feel free to add any 'allowed' manual data to your Metrics  
+   - Please make note of the what Metrics not to test in this feature below   
+
 
    ***  
    *****Note:***** The regular user authentication on our app 'FitOn', with a real or a fake email ID, is different from the Google Authentication of only a valid email account
@@ -64,21 +75,38 @@ Link: http://fiton-dev-without-template.us-west-2.elasticbeanstalk.com/
     - This account has regular user permissions plus administrative features
 
 11. **Ban or Mute Your Created Account**
-    - Ensure the account you created has posted a thread or reply before banning or muting it.
+    > (Only available for Admin Persona)  
+    - Ensure the account you created has posted a thread or reply before banning or muting it  
+    - Also verify the delete functionality of admins for any Threads, and Postss
 
-12. **Review Fitness Trainer Applications**
-    - As an admin, you can view and either accept or deny applications.
+12. **Test Forum Access as Banned/Muted Account**
+    - Log out and then log in as the account you banned/muted
+    - Check the forum access restrictions
+    - Muted accounts will only be able to view in any forum thread
+    - Banned accounts will not be able to also view any forum thread's content (even though the list of forum threads is still visible to them)
 
-13. **Test Forum Access as Banned/Muted Account**
-    - Log out and then log in as the account you banned/muted.
-    - Check the forum access restrictions.
+13. **Unban/Unmute Account**
+    > (Only available for Admin Persona)  
+    - Log back into the admin account
+    - Unban or unmute the account from "Manage Punishments" tab and verify the restored forum access for the originals user
+    
+14. **Review Fitness Trainer Applications**
+    > (Only available for Admin Persona)  
+    - As an admin, you can view Fitness Trainer Applications in "Review Applications" tab page and either "Approve" or "Reject" them    
+    - Accepted Fitness Trainers are shown in the "Fitness Trainers" page with the same details as in the applications
+    - Test this feature on the accounts only you generated (to keep other accounts consistently)
 
-14. **Unban/Unmute Account**
-    - Log back into the admin account.
-    - Unban or unmute the account and verify the restored forum access.
+15. **Fitness Trainers Request User Data** 
+    > (Only available for Fitness Trainer Persona)   
+    - Login as the user for whose fitness trainer application was accepted by the admin above
+    - Fitness Trainer will be able to request user data from the "Users" tab page   
+    - He/She can also cancel the Request which was populated in a new table of the users who kept them in Waiting Lists   
 
-15. **Fitness Trainers Request User Data**
-    - If logged in as a Fitness Trainer, Fitness Trainer will be able to request user data from the Users tab. 
+16. **Regular Users See Available and Requested Fitness Trainers** 
+    > (Only available for Regular User Persona)   
+    - Login as a Regular User who does not qualify as a Fitness Trainer
+    - Navigate to the "Fitness Trainers" page tab to view the list of all Fitness Trainers with a "Provide Access" button   
+    - He/She can also view another list of Fitness Trainers who sent User Data Requests in the Waiting Lists, with an "Accept" and a "Deny" Buttons
 
 ---
 

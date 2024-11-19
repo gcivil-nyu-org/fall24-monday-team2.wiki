@@ -64,7 +64,7 @@ Link: http://fiton-dev-without-template.us-west-2.elasticbeanstalk.com/
    - After submitting your email and seeing "Password Reset Email Sent: Please check your email for a link to reset your password," do not go back to the previous page (inputting email) and make another password request. 
    - Please only make one password request. 
 
-2. Forum By Type 
+2. Forum Filter By Type 
    - Do not filter the threads by Thread or Reply. 
 
 Enjoy testing and have fun!

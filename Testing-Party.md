@@ -64,14 +64,17 @@ Link: http://fiton-dev-without-template.us-west-2.elasticbeanstalk.com/
 
 ## What Not to Test:
 1. Multiple Reset Password Requests
-   - After submitting your email and seeing "Password Reset Email Sent: Please check your email for a link to reset your password," do not go back to the previous page (inputting email) and make another password request. 
-   - Please only make one password request. 
+   - After submitting your email and seeing "Password Reset Email Sent: Please check your email for a link to reset your password," do not go back to the previous page (inputting email) and make another password request
+   - Please only make one password request
 
 2. Forum Filter By Type 
-   - Do not filter the threads by Thread or Reply. 
+   - Do not filter the threads by Thread or Reply
 
 3. Adding Metrics Blood Pressure & Glucose 
-   - In the Metrics page (after authenticating with Google), do not add values for types Blood Pressure and Blood Glucose. 
+   - In the Metrics page (after authenticating with Google), do not add values for types Blood Pressure and Blood Glucose
+
+4. A regular user Accepting or Denying or Providing Access to Fitness Trainers  
+   - In the "Fitness Trainers" page for a regular user, the buttons to "Accept", "Deny", and "Provide Access" buttons are not to be tested
 
 
 

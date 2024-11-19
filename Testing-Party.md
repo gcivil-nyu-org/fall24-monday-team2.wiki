@@ -57,6 +57,9 @@ Link: http://fiton-dev-without-template.us-west-2.elasticbeanstalk.com/
     - Log back into the admin account.
     - Unban or unmute the account and verify the restored forum access.
 
+15. **Fitness Trainers Request User Data**
+    - If logged in as a Fitness Trainer, Fitness Trainer will be able to request user data from the Users tab. 
+
 ---
 
 ## What Not to Test:
@@ -69,5 +72,7 @@ Link: http://fiton-dev-without-template.us-west-2.elasticbeanstalk.com/
 
 3. Adding Metrics Blood Pressure & Glucose 
    - In the Metrics page (after authenticating with Google), do not add values for types Blood Pressure and Blood Glucose. 
+
+
 
 Enjoy testing and have fun!

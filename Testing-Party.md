@@ -123,6 +123,10 @@ Link: http://fiton-dev-without-template.us-west-2.elasticbeanstalk.com/
    - Do not filter the threads by Thread or Reply
    - Do not expect any of the filters to retain the "state" after clicking on the "Apply Filter" button, it will be reset instantaneously
 
+3. Viewing Replies to Your own Post:
+   - Please do not expect to see any of the Replies made by other Users to a particular Post by the current User
+   - They will also not see the Reply button, which is although to be expected naturally
+
 3. Manual Entry of Certain Health Metrics: 
    - In the Metrics page, (after authenticating with Google), do not manually add values for the following data types: Sleep Data, Exercises, Blood Pressure & Glucose
 

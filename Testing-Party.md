@@ -49,20 +49,24 @@ Link: http://fiton-dev-without-template.us-west-2.elasticbeanstalk.com/
     > (Only available for Regular User Persona)  
    - Complete the application form with at least the required data and submit
    - Only PDF files are accepted for the file attachment in Resume/Certifications
-   - Further functionality 
+   - Further functionality will be tested when logged in as an Admin and as a Verified Fitness Trainer               
 
-7. **Download Google Fit and Link Your Google Account (If gmail was provided for testing)**
+7. **Download Google Fit and Link Your Google Account**
+    > (If gmail was provided for testing)
    - Download Google Fit app on your phone
    - Link your Google account to sync fitness data with your Apple Watch or other smartwatch
-   - If you do not have smartwatch, you can link it with the "Health App" on any iPhone
+   - If you do not have smartwatch, you can link it with the "Health App" on any iPhone as well   
    
-8. **Sign In with Google (If gmail was provided for testing)**
+8. **Sign In with Google and View Health Data Metrics**
+    > (Only available if gmail was provided for testing)
    - Navigate to the Metrics (redirected to Profile) section and click "Sign in with Google"
    - Navigate back to the Metrics Page for viewing the realtime Health data
 
-9. **Add Manual Data**
+9. **Add Manual Data and Filter Data**
+    > (Only available if gmail was provided for testing)
    - Feel free to add any 'allowed' manual data to your Metrics  
    - Please make note of the what Metrics not to test in this feature below   
+   - Filtering the Data based on Data Duration (Month/Week/Day), and, further by, its Data Frequency (Week/Day/Hour) is also made available               
 
 
    ***  
@@ -123,7 +127,7 @@ Link: http://fiton-dev-without-template.us-west-2.elasticbeanstalk.com/
    - In the Metrics page, (after authenticating with Google), do not manually add values for the following data types: Sleep Data, Exercises, Blood Pressure & Glucose
 
 4. A regular user Accepting or Denying or Providing Access to Fitness Trainers  
-   - In the "Fitness Trainers" page for a regular user, the buttons to "Accept", "Deny", and "Provide Access" buttons are not to be tested
+   - In the "Fitness Trainers" page for a regular user, the buttons to "Accept", "Deny", and "Provide Access" buttons are not to be tested YET 
 
 
 
